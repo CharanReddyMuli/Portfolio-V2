@@ -12,6 +12,7 @@ import {
   MapPin,
   ExternalLink,
 } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 import "@fontsource-variable/inter";
 import "@fontsource/ibm-plex-mono/latin-400.css";
 import "./style.css";
@@ -438,6 +439,7 @@ function App() {
           )}
         </div>
       </dialog>
+      <Analytics />
     </>
   );
 }
