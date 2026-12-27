@@ -85,7 +85,7 @@ function App() {
               c<span>.</span>
             </span>
             <span>
-              charan<span className="logo-dot">.dev</span>
+              charanreddymuli<span className="logo-dot">.vercel.app</span>
             </span>
           </a>
           <nav className={menu ? "opened" : ""} aria-label="Main navigation">
@@ -371,7 +371,7 @@ function App() {
       <footer>
         <div className="wrap footer-inner">
           <a className="logo" href="#home">
-            charan<span className="logo-dot">.dev</span>
+            charanreddymuli<span className="logo-dot">.vercel.app</span>
           </a>
           <span>Built with intention. Always evolving.</span>
           <div>
