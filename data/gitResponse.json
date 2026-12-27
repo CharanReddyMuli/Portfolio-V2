@@ -1,0 +1,2665 @@
+{
+    "data": {
+        "user": {
+            "login": "CharanReddyMuli",
+            "name": "Charan reddy",
+            "avatarUrl": "https://avatars.githubusercontent.com/u/135025143?u=101d6a5836a7572020bc707be768c59118ff2e59&v=4",
+            "bio": "CSE student | Cybersecurity & Digital Forensics | Skilled in Python & Java | Exploring tech and innovation",
+            "followers": {
+                "totalCount": 6
+            },
+            "following": {
+                "totalCount": 1
+            },
+            "repoCount": {
+                "totalCount": 18
+            },
+            "contributionsCollection": {
+                "contributionCalendar": {
+                    "totalContributions": 523,
+                    "weeks": [
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2025-12-28",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2025-12-29",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2025-12-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2025-12-31",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-01-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-01-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-01-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-24",
+                                    "contributionCount": 6,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-01-25",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-01-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-27",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-28",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-29",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-01-31",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-02-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-02-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-02-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-18",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-02-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-02-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-24",
+                                    "contributionCount": 4,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-02-25",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-02-26",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-02-27",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-02-28",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-03-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-03-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-03-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-20",
+                                    "contributionCount": 9,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-03-21",
+                                    "contributionCount": 8,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-03-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-24",
+                                    "contributionCount": 9,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-03-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-27",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-28",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-03-29",
+                                    "contributionCount": 12,
+                                    "contributionLevel": "SECOND_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-03-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-03-31",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-04-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-06",
+                                    "contributionCount": 6,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-04-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-10",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-04-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-04-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-04-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-24",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-04-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-27",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-28",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-29",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-04-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-05-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-05-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-05-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-19",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-05-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-21",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-05-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-05-24",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-26",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-05-27",
+                                    "contributionCount": 8,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-05-28",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-05-29",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-05-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-05-31",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-06-07",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-06-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-09",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-06-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-06-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-06-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-24",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-27",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-06-28",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-06-29",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-06-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-07-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-07-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-07-13",
+                                    "contributionCount": 13,
+                                    "contributionLevel": "SECOND_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-14",
+                                    "contributionCount": 31,
+                                    "contributionLevel": "THIRD_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-15",
+                                    "contributionCount": 20,
+                                    "contributionLevel": "SECOND_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-16",
+                                    "contributionCount": 8,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-17",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-18",
+                                    "contributionCount": 10,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-07-19",
+                                    "contributionCount": 7,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-20",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-21",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-22",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-23",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-24",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-25",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-07-26",
+                                    "contributionCount": 8,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-27",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-28",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-29",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-30",
+                                    "contributionCount": 4,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-07-31",
+                                    "contributionCount": 4,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-01",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-08-02",
+                                    "contributionCount": 26,
+                                    "contributionLevel": "THIRD_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-03",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-04",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-05",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-06",
+                                    "contributionCount": 4,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-08-08",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-08-09",
+                                    "contributionCount": 9,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-10",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-11",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-12",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-13",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-14",
+                                    "contributionCount": 12,
+                                    "contributionLevel": "SECOND_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-08-16",
+                                    "contributionCount": 11,
+                                    "contributionLevel": "SECOND_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-17",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-18",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-19",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-20",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-21",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-22",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-08-23",
+                                    "contributionCount": 4,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-24",
+                                    "contributionCount": 4,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-25",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-26",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-27",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-28",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-29",
+                                    "contributionCount": 43,
+                                    "contributionLevel": "FOURTH_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-08-30",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-08-31",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-01",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-02",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-03",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-04",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-05",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-09-06",
+                                    "contributionCount": 4,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-07",
+                                    "contributionCount": 7,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-08",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-09",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-10",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-11",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-12",
+                                    "contributionCount": 7,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-09-13",
+                                    "contributionCount": 9,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-14",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-15",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-16",
+                                    "contributionCount": 10,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-17",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-18",
+                                    "contributionCount": 12,
+                                    "contributionLevel": "SECOND_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-19",
+                                    "contributionCount": 7,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-09-20",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-09-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-24",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-09-27",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-28",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-29",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-09-30",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-10-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-10-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-06",
+                                    "contributionCount": 8,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-10-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-09",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-10-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-10-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-10-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-24",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-10-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-27",
+                                    "contributionCount": 9,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-10-28",
+                                    "contributionCount": 1,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-10-29",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-10-31",
+                                    "contributionCount": 8,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-11-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-05",
+                                    "contributionCount": 3,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-11-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-11-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-14",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-11-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-11-22",
+                                    "contributionCount": 14,
+                                    "contributionLevel": "SECOND_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-11-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-24",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-11-27",
+                                    "contributionCount": 2,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-11-28",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-11-29",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-11-30",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-01",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-02",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-03",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-04",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-05",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-12-06",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-07",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-08",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-09",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-10",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-11",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-12",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-12-13",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-14",
+                                    "contributionCount": 6,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-12-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-16",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-17",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-18",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-19",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-12-20",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-21",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-22",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-23",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-24",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-25",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                },
+                                {
+                                    "date": "2026-12-26",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        },
+                        {
+                            "contributionDays": [
+                                {
+                                    "date": "2026-12-27",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            "topRepositories": {
+                "nodes": [
+                    {
+                        "name": "Portfolio",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/Portfolio",
+                        "stargazerCount": 1,
+                        "forkCount": 2,
+                        "primaryLanguage": {
+                            "name": "HTML",
+                            "color": "#e34c26"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 97308,
+                                    "node": {
+                                        "name": "HTML",
+                                        "color": "#e34c26"
+                                    }
+                                },
+                                {
+                                    "size": 31148,
+                                    "node": {
+                                        "name": "CSS",
+                                        "color": "#663399"
+                                    }
+                                },
+                                {
+                                    "size": 24384,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
+                                    }
+                                },
+                                {
+                                    "size": 8834,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "LeetCode-Sync",
+                        "description": "Automatically synchronize accepted LeetCode solutions to GitHub with GraphQL, SQLite state management, README generation, and GitHub Actions.",
+                        "url": "https://github.com/CharanReddyMuli/LeetCode-Sync",
+                        "stargazerCount": 1,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 30251,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "LeetCode-Solutions",
+                        "description": "Automatically synchronized archive of accepted LeetCode solutions generated by LeetCode Sync.",
+                        "url": "https://github.com/CharanReddyMuli/LeetCode-Solutions",
+                        "stargazerCount": 1,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Java",
+                            "color": "#b07219"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 43118,
+                                    "node": {
+                                        "name": "Java",
+                                        "color": "#b07219"
+                                    }
+                                },
+                                {
+                                    "size": 8521,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                },
+                                {
+                                    "size": 5826,
+                                    "node": {
+                                        "name": "C++",
+                                        "color": "#f34b7d"
+                                    }
+                                },
+                                {
+                                    "size": 3945,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
+                                    }
+                                },
+                                {
+                                    "size": 3758,
+                                    "node": {
+                                        "name": "TypeScript",
+                                        "color": "#3178c6"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "AquaTrace",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/AquaTrace",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 62468,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                },
+                                {
+                                    "size": 41507,
+                                    "node": {
+                                        "name": "TypeScript",
+                                        "color": "#3178c6"
+                                    }
+                                },
+                                {
+                                    "size": 381,
+                                    "node": {
+                                        "name": "HTML",
+                                        "color": "#e34c26"
+                                    }
+                                },
+                                {
+                                    "size": 353,
+                                    "node": {
+                                        "name": "Mako",
+                                        "color": "#7e858d"
+                                    }
+                                },
+                                {
+                                    "size": 281,
+                                    "node": {
+                                        "name": "Dockerfile",
+                                        "color": "#384d54"
+                                    }
+                                },
+                                {
+                                    "size": 170,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "FFCS",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/FFCS",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 80135,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                },
+                                {
+                                    "size": 28889,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
+                                    }
+                                },
+                                {
+                                    "size": 16946,
+                                    "node": {
+                                        "name": "CSS",
+                                        "color": "#663399"
+                                    }
+                                },
+                                {
+                                    "size": 4429,
+                                    "node": {
+                                        "name": "HTML",
+                                        "color": "#e34c26"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "NPTEL-Practice-2.0",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/NPTEL-Practice-2.0",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "TypeScript",
+                            "color": "#3178c6"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 56525,
+                                    "node": {
+                                        "name": "TypeScript",
+                                        "color": "#3178c6"
+                                    }
+                                },
+                                {
+                                    "size": 9448,
+                                    "node": {
+                                        "name": "CSS",
+                                        "color": "#663399"
+                                    }
+                                },
+                                {
+                                    "size": 446,
+                                    "node": {
+                                        "name": "HTML",
+                                        "color": "#e34c26"
+                                    }
+                                },
+                                {
+                                    "size": 242,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "NPTEL-Practice-",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/NPTEL-Practice-",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "TypeScript",
+                            "color": "#3178c6"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 24162,
+                                    "node": {
+                                        "name": "TypeScript",
+                                        "color": "#3178c6"
+                                    }
+                                },
+                                {
+                                    "size": 498,
+                                    "node": {
+                                        "name": "HTML",
+                                        "color": "#e34c26"
+                                    }
+                                },
+                                {
+                                    "size": 432,
+                                    "node": {
+                                        "name": "CSS",
+                                        "color": "#663399"
+                                    }
+                                },
+                                {
+                                    "size": 242,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "ProfileCounter",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/ProfileCounter",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 1904,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "HospitalManagementSystem",
+                        "description": "A simple Java console-based Hospital Management System for managing patients, doctors, and hospital records using core Java and OOP concepts.",
+                        "url": "https://github.com/CharanReddyMuli/HospitalManagementSystem",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Java",
+                            "color": "#b07219"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 10077,
+                                    "node": {
+                                        "name": "Java",
+                                        "color": "#b07219"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "student-management-performance-analysis",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/student-management-performance-analysis",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Java",
+                            "color": "#b07219"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 115232,
+                                    "node": {
+                                        "name": "Java",
+                                        "color": "#b07219"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "temperature-server",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/temperature-server",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 4688,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "CharanReddyMuli",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/CharanReddyMuli",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 29707,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "QR-File-Transfer-System",
+                        "description": "QR File Transfer Experiment using Python, OpenCV, and QR Codes. This fun project transfers files visually between two laptops by converting file chunks into dynamically changing QR codes and reconstructing them through webcam scanning. Not practical for large files \u2014 just a creative computer vision + data transmission experiment.",
+                        "url": "https://github.com/CharanReddyMuli/QR-File-Transfer-System",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 2421,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "machine-learning-ddos-detection-iot",
+                        "description": "Detection of DDoS attacks in Healthcare IoT networks using Random Forest and MQTT dataset (Group Project).",
+                        "url": "https://github.com/CharanReddyMuli/machine-learning-ddos-detection-iot",
+                        "stargazerCount": 0,
+                        "forkCount": 1,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 13810,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Python-Keystroke-Logger-Educational-Project-",
+                        "description": "A Python-based keyboard activity monitoring tool built for educational purposes. Demonstrates keystroke logging, multithreading, file handling, and email automation while emphasizing ethical use and user consent.",
+                        "url": "https://github.com/CharanReddyMuli/Python-Keystroke-Logger-Educational-Project-",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 4411,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Multi-Threaded_Port_Scanner",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/Multi-Threaded_Port_Scanner",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 1421,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "oss-audit-24BCY10254",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/oss-audit-24BCY10254",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Shell",
+                            "color": "#89e051"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 18467,
+                                    "node": {
+                                        "name": "Shell",
+                                        "color": "#89e051"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "First_git",
+                        "description": "This is my first git project",
+                        "url": "https://github.com/CharanReddyMuli/First_git",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 20,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "languageBreakdown": [
+                {
+                    "name": "Python",
+                    "percentage": 31.59,
+                    "color": "#3572A5"
+                },
+                {
+                    "name": "Java",
+                    "percentage": 21.41,
+                    "color": "#b07219"
+                },
+                {
+                    "name": "TypeScript",
+                    "percentage": 16.01,
+                    "color": "#3178c6"
+                },
+                {
+                    "name": "HTML",
+                    "percentage": 13.1,
+                    "color": "#e34c26"
+                },
+                {
+                    "name": "CSS",
+                    "percentage": 7.37,
+                    "color": "#663399"
+                },
+                {
+                    "name": "JavaScript",
+                    "percentage": 7.36,
+                    "color": "#f1e05a"
+                },
+                {
+                    "name": "Shell",
+                    "percentage": 2.35,
+                    "color": "#89e051"
+                },
+                {
+                    "name": "C++",
+                    "percentage": 0.74,
+                    "color": "#f34b7d"
+                },
+                {
+                    "name": "Mako",
+                    "percentage": 0.04,
+                    "color": "#7e858d"
+                },
+                {
+                    "name": "Dockerfile",
+                    "percentage": 0.04,
+                    "color": "#384d54"
+                }
+            ]
+        },
+        "mergedPRs": {
+            "issueCount": 0
+        }
+    }
+}

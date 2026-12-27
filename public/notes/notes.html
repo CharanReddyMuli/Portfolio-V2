@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="UTF-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Engineering notes · Charan Reddy Muli</title>
+  <link rel="icon" href="../mark.svg" />
+  <link rel="stylesheet" href="../themes.css" />
+  <script src="../theme-init.js"></script>
+  <style>
+    body {
+      max-width: 740px;
+      margin: 50px auto;
+      padding: 0 24px;
+      background: var(--bg);
+      color: var(--soft);
+      font: 17px/1.8 system-ui;
+    }
+    a,
+    strong {
+      color: var(--mint);
+    }
+    pre,
+    table {
+      overflow: auto;
+      display: block;
+      background: var(--card);
+      padding: 18px;
+      border-radius: 10px;
+    }
+    td,
+    th {
+      padding: 8px;
+    }
+    h1,
+    h2,
+    h3 {
+      color: var(--ink);
+      line-height: 1.25;
+      margin-top: 1.6em;
+    }
+    hr {
+      border: 1px solid var(--line);
+    }
+    code {
+      overflow-wrap: anywhere;
+    }
+    img {
+      max-width: 100%;
+    }
+  </style>
+  <a href="../index.html#writing">Back to portfolio</a>
+  <main aria-live="polite">Loading note…</main>
+  <script>
+    const file = new URLSearchParams(location.search).get("article"),
+      main = document.querySelector("main");
+    if (
+      [
+        "leetcode-sync.html",
+        "linux.html",
+        "Linux-file-system.html",
+        "tcp_ip.html",
+        "isp_to_router.html",
+        "sql.html",
+      ].includes(file)
+    )
+      fetch(file)
+        .then((r) => {
+          if (!r.ok) throw Error();
+          return r.text();
+        })
+        .then((t) => {
+          main.innerHTML = t;
+          document.title =
+            main.querySelector("h1")?.textContent || document.title;
+        })
+        .catch(() => (main.textContent = "Article unavailable."));
+    else main.textContent = "Choose an article from the portfolio.";
+  </script>
+</html>

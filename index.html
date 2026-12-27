@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Charan Reddy Muli — DevSecOps Portfolio</title>
+    <meta
+      name="description"
+      content="DevSecOps projects, cloud infrastructure and automation by Charan Reddy Muli, a cybersecurity student at VIT Bhopal."
+    />
+    <meta name="theme-color" content="#101416" />
+    <meta
+      property="og:title"
+      content="Charan Reddy Muli — Thoughtful code. Resilient systems."
+    />
+    <meta
+      property="og:description"
+      content="Cloud, automation, and security projects. A portfolio by Charan Reddy Muli."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="/themes.css" />
+    <script>
+      // Shared with the notes reader. Fails safely when browser storage is unavailable.
+      try {
+        const theme = JSON.parse(
+          localStorage.getItem("charan-portfolio-preferences-v2") || "{}",
+        ).theme;
+        document.documentElement.dataset.theme = [
+          "paper",
+          "midnight",
+          "forest",
+          "rose",
+        ].includes(theme)
+          ? theme
+          : "midnight";
+      } catch {
+        document.documentElement.dataset.theme = "midnight";
+      }
+    </script>
+    <link rel="icon" href="./mark.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
